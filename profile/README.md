@@ -25,11 +25,10 @@ Many of not all of these games will play on the Z180-Nouveau too.
 These games are released for Z80-Retro!, Z180-Nouveau and the NABU.
 
 - [https://github.com/productiondave/nabu-games](https://github.com/productiondave/nabu-games)
-  - Tetris, Snake, Invaders
-- [https://github.com/productiondave/NABU-LIB](https://github.com/productiondave/NABU-LIB)
-  - Support library for nabu-games targeting the NABU
-- [https://github.com/productiondave/z80retro-lib](https://github.com/productiondave/z80retro-lib)
-  - Support library for nabu-games targeting the Z80-Retro and the Z180-Nouveau
+  - Tetris, TetrisMP, Snake, Invaders
+- [https://github.com/productiondave/libnabu](https://github.com/productiondave/libnabu)
+  - Support library for nabu-games targeting the NABU and the Z80-Retro
+    (including the Z180-Nouveau)
 
 ### 6502
 
